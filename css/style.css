@@ -1,0 +1,195 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    color:#333;
+
+}
+
+header{
+
+    background:#222;
+    color:white;
+    padding:20px;
+
+    position:sticky;
+    top:0;
+
+}
+
+header h1{
+
+    text-align:center;
+    margin-bottom:15px;
+
+}
+
+nav ul{
+
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    gap:30px;
+
+}
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+
+}
+
+nav a:hover{
+
+    color:#00bfff;
+
+}
+
+.ativo{
+
+    color:#00bfff;
+
+}
+
+main{
+
+    width:80%;
+    margin:auto;
+    padding:40px;
+
+}
+
+section{
+
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+
+}
+
+h2{
+
+    margin-bottom:20px;
+
+}
+
+h3{
+
+    margin-top:25px;
+    margin-bottom:10px;
+
+}
+
+ul{
+
+    margin-left:20px;
+
+}
+
+.foto{
+
+    width:180px;
+    border-radius:50%;
+    display:block;
+    margin:auto;
+    margin-bottom:20px;
+
+}
+
+.projeto{
+
+    margin-bottom:30px;
+
+}
+
+.projeto img{
+
+    width:100%;
+    max-width:400px;
+    border-radius:8px;
+
+}
+
+.projeto a{
+
+    display:inline-block;
+    margin-top:10px;
+    color:white;
+    background:#222;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+
+}
+
+.projeto a:hover{
+
+    background:#00bfff;
+
+}
+
+form{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+label{
+
+    margin-top:15px;
+
+}
+
+input, textarea{
+
+    padding:10px;
+    margin-top:5px;
+    border:1px solid #aaa;
+    border-radius:5px;
+
+}
+
+textarea{
+
+    resize:vertical;
+    height:150px;
+
+}
+
+button{
+
+    margin-top:20px;
+    padding:12px;
+    background:#222;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+
+}
+
+button:hover{
+
+    background:#00bfff;
+
+}
+
+footer{
+
+    text-align:center;
+    padding:20px;
+    background:#222;
+    color:white;
+    margin-top:40px;
+
+}
